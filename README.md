@@ -1,12 +1,35 @@
-# Yusen (Eason) Zhao
+# Yusen (Eason) Zhao · Personal website
 
-Open index.html for a quick preview. For normal PDF download behavior, run `python3 -m http.server 8000 --bind 127.0.0.1` inside this folder and open http://127.0.0.1:8000/. Stop with Control-C. The site uses relative paths and .nojekyll, so the contents of this folder can serve as a GitHub Pages root without a build.
+I’m Eason, a Computer Science undergraduate at the University of Toronto’s St. George campus. I’m interested in how machines learn from experience, the mathematics behind their decisions, and the software that puts those ideas to work.
 
-## Editing
+**[Visit my website](https://eason070927.github.io/)** · [Research interests](https://eason070927.github.io/#research) · [CV (PDF)](https://eason070927.github.io/assets/documents/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/eason-zhao-e927/)
 
-- Edit index.html for biography, education, skills and links. Review the first-year wording each academic year. The five research questions are suggested personal interests, with no claims of research experience. Keep buttons and articles in matching order.
-- To add a project, copy the article inside project-template into completed-projects and replace its URL, title and description. Repeat for each finished project. main.js reveals the section and navigation link when it finds the first article.
-- Replace assets/documents/resume.pdf to update both CV buttons and the download. Check embedded links whenever your email changes.
-- Both themes show the original portrait in full color. The circular crop is set in style.css. The JPEG files are unchanged.
-- main.js handles navigation, topics and theme. The browser follows the system until you toggle the theme. Clear the yz-theme local storage key to follow the system again.
-- network.js draws an illustrative feedforward network. Hover a neuron or select a layer to trace connections. Select it again to clear. The signals illustrate information flow without training or running a model.
+## Explore the site
+
+The homepage opens with an interactive diagram of a feedforward neural network. Hover over a neuron to trace its connections, or select a layer with a mouse, a tap, or the keyboard. The moving dots illustrate how information travels from input to prediction.
+
+The research section brings together five questions I’d like to explore as an undergraduate. They range from how a model adjusts its weights to whether a robot can use what it learned in simulation. The site also covers my coursework, study group leadership, and interests outside the classroom.
+
+## How it works
+
+The site runs on GitHub Pages using HTML, CSS, and vanilla JavaScript. The network is drawn in SVG. The layout adapts to smaller screens, follows the visitor’s color scheme, and respects reduced-motion preferences.
+
+<details>
+<summary>Local preview and source files</summary>
+
+Run this command from the repository root, then open [localhost](http://127.0.0.1:8000/).
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+There’s no build step. Press Ctrl+C to stop the server.
+
+| File | Purpose |
+| --- | --- |
+| [index.html](index.html) | Page content, research questions, and project template |
+| [style.css](style.css) | Typography, responsive layout, and themes |
+| [main.js](main.js) | Navigation, theme selection, and research topics |
+| [network.js](network.js) | SVG network, connections, and signal animation |
+
+</details>
