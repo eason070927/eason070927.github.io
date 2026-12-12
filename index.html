@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yusen (Eason) Zhao · Computer Science · University of Toronto</title>
+  <meta name="description" content="Yusen (Eason) Zhao, a Computer Science undergraduate at the University of Toronto, St. George. Academic interests in machine learning, reinforcement learning and mathematics.">
+  <link rel="icon" href="favicon.svg">
+  <script>
+    try {
+      const saved = localStorage.getItem('yz-theme')
+      if (saved) document.documentElement.dataset.theme = saved
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="main.js"></script>
+  <script defer src="network.js"></script>
+</head>
+<body>
+<a class="skip" href="#home">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+</svg>
+<header>
+  <div class="bar wrap">
+    <a href="#home" aria-label="Yusen Zhao home"><svg class="logo" viewBox="0 0 48 32" aria-hidden="true"><path stroke-width="4" stroke-linecap="butt" d="M2 4l10 13L22 4M12 17v12M25 6h15L23 26h16"/><circle cx="45" cy="26" r="2.6" fill="var(--blue)" stroke="none"/></svg></a>
+    <button id="menu" aria-controls="navigation" aria-expanded="false" hidden>Menu <svg viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg></button>
+    <nav id="navigation" aria-label="Main">
+      <a href="#home" aria-current="location">About</a>
+      <a href="#research">Research</a>
+      <a href="#academic">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects" hidden>Projects</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme" hidden aria-label="Switch theme">
+      <svg viewBox="0 0 24 24"><path d="M21 14A9.1 9.1 0 0 1 10 3a9.1 9.1 0 1 0 11 11Z"/></svg>
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+    </button>
+  </div>
+</header>
+<main class="wrap">
+  <section id="home" aria-label="About me">
+    <div>
+      <div class="identity">
+        <img src="assets/images/portrait-360.jpg" width="104" height="104" alt="Yusen (Eason) Zhao">
+        <span><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>Toronto, Canada</span>
+      </div>
+      <h1>Yusen <i>(Eason)</i> Zhao<span>.</span></h1>
+      <p class="degree">Computer Science<span> · </span><b class="campus">University of Toronto, St.&nbsp;George</b></p>
+      <p class="intro">I’m a first-year undergraduate interested in how machines learn from data and experience. I’m exploring the mathematics behind artificial intelligence and the software engineering that makes it work.</p>
+      <div class="links">
+        <a class="primary" href="assets/documents/resume.pdf" target="_blank" rel="noopener">View CV <svg><use href="#arrow"/></svg></a>
+        <a href="https://github.com/eason070927"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .8A11.5 11.5 0 0 0 8.36 23.2c.58.1.79-.25.79-.56v-2.2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.12-3.05 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.73.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.42.36.78 1.07.78 2.15v3.2c0 .32.21.68.8.56A11.5 11.5 0 0 0 12 .8Z"/></svg>GitHub</a>
+        <a href="https://www.linkedin.com/in/eason-zhao-e927/"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2M5 9v10h3V9zm1.5-5a1.75 1.75 0 1 0 .01 3.5A1.75 1.75 0 0 0 6.5 4M10 9v10h3v-5.5c0-2.6 3.6-2.9 3.6.1V19H20v-6c0-5-5-5.1-7-2.7V9z"/></svg>LinkedIn</a>
+        <a href="mailto:eason070927@gmail.com"><svg><use href="#mail"/></svg>Email</a>
+      </div>
+    </div>
+    <figure hidden>
+      <div id="network" role="group" aria-label="Explore the five layers of a feedforward neural network">
+        <svg viewBox="0 0 500 360" aria-hidden="true"></svg>
+      </div>
+      <figcaption><span>Fig. 01</span><output>Feedforward neural network</output><button id="pause" aria-label="Pause signals">Ⅱ</button></figcaption>
+    </figure>
+  </section>
+  <section id="research">
+    <h2>Research interests</h2>
+    <p>Questions I’d like to explore as an undergraduate.</p>
+    <div class="map">
+      <div class="branches" aria-label="Research topics" role="group">
+        <button>Mathematical foundations<span></span></button>
+        <button>Machine learning<span></span></button>
+        <button>Language &amp; vision<span></span></button>
+        <button>Reinforcement learning<span></span></button>
+        <button>AI systems &amp; robotics<span></span></button>
+      </div>
+      <div class="answers" aria-live="polite">
+        <article><small>Mathematics → Machine learning</small><h3>How does a model know which way to adjust?</h3><p>Linear algebra gives us a way to represent data as vectors. Calculus tells us how a small change in each weight affects a model’s error. I’d like to understand when following that signal leads to better predictions on new data.</p></article>
+        <article><small>Machine learning → Representation learning</small><h3>What does a neural network learn to notice?</h3><p>In deep learning, each layer transforms the output of the previous one. I’m curious about how simple features like edges can become a representation of a whole object, and how that representation changes when we add language.</p></article>
+        <article><small>Representation learning → Language &amp; vision</small><h3>What connects a word to an image?</h3><p>A large language model can learn from the words around “hold.” A vision-language model can also see a climber reaching for one. I’d like to understand how the model connects the word to the right part of the wall.</p></article>
+        <article><small>Machine learning → Decision making</small><h3>Which move made the climb possible?</h3><p>A climber might reach the top because of a foothold chosen several moves earlier. In reinforcement learning, an agent faces a similar problem. How can it learn which actions helped when the reward comes much later?</p></article>
+        <article><small>Reinforcement learning → Embodied AI</small><h3>Can a robot use what it learned in simulation?</h3><p>A robot trained in simulation might struggle when friction or lighting changes. I’m interested in how perception and decision making work together in robotics, and in the AI infrastructure needed to run and compare training experiments.</p></article>
+      </div>
+    </div>
+  </section>
+  <section id="academic" class="split">
+    <h2>Education</h2>
+    <div>
+      <article>
+        <div class="row"><h3>University of Toronto</h3><span class="date">Sep 2026 – Present</span></div>
+        <p>Computer Science, Faculty of Arts &amp; Science · St. George</p>
+        <ul><li><code>CSC110</code> Foundations of Computer Science I</li><li><code>MAT137</code> Calculus!</li><li><code>MAT223</code> Linear Algebra I</li></ul>
+      </article>
+      <article>
+        <div class="row"><h3>Westfield Secondary School</h3><span class="date">Sep 2024 – Jun 2026</span></div>
+        <p>Ontario Secondary School Diploma (OSSD) · Grade 12 top six average of 96%</p>
+      </article>
+    </div>
+  </section>
+  <section class="split" id="skills">
+    <h2>Technical skills</h2>
+    <dl>
+      <dt>Programming</dt><dd>Python</dd>
+      <dt>Developer tools</dt><dd>Git, GitHub, Visual Studio Code</dd>
+      <dt>Mathematics</dt><dd>Linear algebra, calculus, mathematical reasoning</dd>
+      <dt>Languages</dt><dd>Mandarin Chinese (native), English (C1)</dd>
+    </dl>
+  </section>
+  <section class="split" id="projects" hidden>
+    <h2>Selected projects</h2>
+    <div id="completed-projects"><!-- Add one article per completed project here. --></div>
+    <template id="project-template">
+      <article><h3><a href="URL">Project title ↗</a></h3><p>Description and contribution.</p></article>
+    </template>
+  </section>
+  <section class="split" id="leadership">
+    <h2>Leadership &amp; achievements</h2>
+    <div>
+      <article><div class="row"><h3>Recognized Study Group Leader</h3><span class="date">Sep 2026 – Present</span></div>
+        <p>At the University of Toronto, I lead undergraduate study sessions and coordinate group discussions where we solve problems together.</p></article>
+      <article><h3>University of Waterloo mathematics contests</h3>
+        <ul><li>Euclid Mathematics Contest — Distinction (Top 25%)</li><li>Fermat Mathematics Contest — Distinction (Top 25%)</li><li>Hypatia Mathematics Contest — School Champion</li></ul></article>
+      <article><h3>Community volunteering</h3><p>I’ve volunteered approximately 150 hours in Ontario, including helping organize Chinese New Year activities and supporting food bank outreach.</p></article>
+    </div>
+  </section>
+  <section class="split" id="personal"><h2>Personal interests</h2><p>I enjoy rock climbing and bouldering, playing the ocarina, and exploring music, mathematics and technology.</p></section>
+  <section class="split" id="cv"><h2>Curriculum vitae</h2>
+    <div class="links"><a class="primary" href="assets/documents/resume.pdf" target="_blank" rel="noopener">View CV <svg><use href="#arrow"/></svg></a>
+    <a href="assets/documents/resume.pdf" download="yusen_zhao_resume.pdf"><svg viewBox="0 0 24 24"><path d="M12 2v14m-6-6 6 6 6-6M3 17v4h18v-4"/></svg>Download PDF</a></div>
+  </section>
+  <section class="split" id="contact"><h2>Contact</h2>
+    <div class="links"><a href="mailto:eason070927@gmail.com">eason070927@gmail.com <svg><use href="#arrow"/></svg></a>
+      <a href="https://github.com/eason070927">GitHub ↗</a><a href="https://www.linkedin.com/in/eason-zhao-e927/">LinkedIn ↗</a></div>
+  </section>
+</main>
+<footer class="wrap row">© 2026 Yusen (Eason) Zhao <a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
